@@ -2,8 +2,7 @@
 
 Wear OS by Google
 
-}```
-Discussion
+
 
 - Vertical Layout:
 
